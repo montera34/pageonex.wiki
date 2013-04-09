@@ -16,8 +16,10 @@ Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.
 ## Developer
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
+
 The pagination is made using`will_paginate gem` and the styling with 'bootstrap-will_paginate'.
 
 ### Switch between embedding image files from kiosko.net or storing locally
 Change value to false at config/initializers/application.rb:
+
 `Pageonex::Application.config.use_local_images = true`
