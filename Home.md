@@ -2,6 +2,7 @@ This is the wiki for PageOneX. We'll use this to document everything related to 
 
 Help us document the project!
 
+## User
 ### Export data to .ods
 From the display view it is possible to export to a multiple sheet .ods file.
 The first sheet contains the total average per day and topic. The other sheets contain the same data per newspaper.
@@ -11,3 +12,8 @@ The first column of every sheet is a number. If you format the cell to "date for
 ![Tutorial PageOnex in Spanish](http://image.slidesharecdn.com/pageonex-130215184518-phpapp02/95/slide-1-638.jpg?1360975658)
 
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
+
+## Developer
+### Controlling pagination: number of threads in /threads index:
+Change the value of `self.per_page = 20` in app/models/threadx.rb
+The pagination is made using`will_paginate gem` and the styling with 'bootstrap-will_paginate'.
