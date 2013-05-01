@@ -23,3 +23,8 @@ The pagination is made using`will_paginate gem` and the styling with 'bootstrap-
 Change value to false at config/initializers/application.rb:
 
 `Pageonex::Application.config.use_local_images = true`
+
+### Granting admin privileges ###
+From the console (replace user@domain.com with the user's email):
+
+    User.find_by_email('user@domain.com').update_attribute :admin, true
