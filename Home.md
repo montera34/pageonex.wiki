@@ -8,6 +8,12 @@ From the display view it is possible to export to a multiple sheet .ods file.
 The first sheet contains the total average per day and topic. The other sheets contain the same data per newspaper.
 The first column of every sheet is a number. If you format the cell to "date format" it will render the date.
 
+### Use keyboard shortcuts to make some actions while coding:
++ ← = previous image
++ → = next image
++ n = nothing to code
+
+
 ### Tutorial: How to use PageOneX
 ![Tutorial PageOnex in Spanish](http://image.slidesharecdn.com/pageonex-130215184518-phpapp02/95/slide-1-638.jpg?1360975658)
 
