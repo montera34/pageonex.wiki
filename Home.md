@@ -31,6 +31,9 @@ Change value to false at config/initializers/application.rb:
 `Pageonex::Application.config.use_local_images = true`
 
 ### Granting admin privileges ###
-From the console (replace user@domain.com with the user's email):
+From the console (replace user@domain.com with the user's email). The console should be run in production mode.
+    RAILS_ENV="production" rails console 
+
+Once inside the console, run the following:
 
     User.find_by_email('user@domain.com').update_attribute :admin, true
