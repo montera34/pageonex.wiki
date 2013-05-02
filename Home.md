@@ -32,7 +32,8 @@ Change value to false at config/initializers/application.rb:
 
 ### Granting admin privileges ###
 From the console (replace user@domain.com with the user's email). The console should be run in production mode.
-    RAILS_ENV="production" rails console 
+
+`RAILS_ENV="production" rails console`
 
 Once inside the console, run the following:
 
