@@ -38,3 +38,7 @@ From the console (replace user@domain.com with the user's email). The console sh
 Once inside the console, run the following:
 
     User.find_by_email('user@domain.com').update_attribute :admin, true
+
+### Prevent certain user names from being used ###
+
+To add invalid usernames, just modify the list in the ok_username method of app/models/user.rb.
