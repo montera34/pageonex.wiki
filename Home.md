@@ -47,4 +47,4 @@ To add invalid usernames, just modify the list in the ok_username method of app/
 
 If you want to try and get all the images for a thread again:
 
-    Threadx.find([ID]).scrape_all_images true
+    Threadx.find_by_thread_name([slug]).scrape_all_images true
