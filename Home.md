@@ -51,4 +51,4 @@ If you want to try and get all the images for a thread again:
 
 ### Padding for grid of images in display
 
-You can edit it in [line 141 of the threadx model](https://github.com/numeroteca/pageonex/blob/master/app/models/threadx.rb#L142)
+You can edit it in [line 141 of the threadx model](https://github.com/numeroteca/pageonex/blob/master/app/models/threadx.rb#L141)
