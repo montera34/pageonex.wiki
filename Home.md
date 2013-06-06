@@ -48,3 +48,7 @@ To add invalid usernames, just modify the list in the ok_username method of app/
 If you want to try and get all the images for a thread again:
 
     Threadx.find_by_thread_name([slug]).scrape_all_images true
+
+### Padding for grid of images in display
+You can edit it in line :119 at /app/models/threadx.rb
+    def generate_composite_images width=970, force=false, padding=3
