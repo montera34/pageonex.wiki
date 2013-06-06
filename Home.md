@@ -50,5 +50,5 @@ If you want to try and get all the images for a thread again:
     Threadx.find_by_thread_name([slug]).scrape_all_images true
 
 ### Padding for grid of images in display
-You can edit it in line :119 at /app/models/threadx.rb
-    def generate_composite_images width=970, force=false, padding=3
+
+You can edit it in [line 141 of the threadx model](https://github.com/numeroteca/pageonex/blob/master/app/models/threadx.rb#L142)
