@@ -56,6 +56,9 @@ You can edit it in [line 141 of the threadx model](https://github.com/numeroteca
 
 ### Forcing  to rescrape all the images for a thread
 Open rails console:
+
      rails console production
+
 An once inside:
+
      Threadx.find_by_thread_name([slug]).scrape_all_images true
