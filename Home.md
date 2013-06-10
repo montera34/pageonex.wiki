@@ -52,3 +52,10 @@ If you want to try and get all the images for a thread again:
 ### Padding for grid of images in display
 
 You can edit it in [line 141 of the threadx model](https://github.com/numeroteca/pageonex/blob/master/app/models/threadx.rb#L141)
+
+
+### Forcing  to rescrape all the images for a thread
+Open rails console:
+     rails console production
+An once inside:
+     Threadx.find_by_thread_name([slug]).scrape_all_images true
