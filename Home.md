@@ -25,6 +25,16 @@ Change the value of `self.per_page = 20` in app/models/threadx.rb
 
 The pagination is made using`will_paginate gem` and the styling with 'bootstrap-will_paginate'.
 
+### How to update the list of newspapers available from Kiosko.net?
+
+First you need to run the scraperm it will check all the newspapers available in kiosko.net and will write the new found ones in public/kiosko_scraped.csv
+
+     rake scraping:update_media['public/kiosko_scraped.csv']
+
+Then you need to update the list of newspapers into the data base:
+
+    rake scraping:update_media
+
 ### Switch between embedding image files from kiosko.net or storing locally
 Change value to false at config/initializers/application.rb:
 
