@@ -3,10 +3,17 @@ This is the wiki for PageOneX. We'll use this to document everything related to 
 Help us document the project!
 
 ## User
-### Export data to .ods
-From the display view it is possible to export to a multiple sheet .ods file.
-The first sheet contains the total average per day and topic. The other sheets contain the same data per newspaper.
-The first column of every sheet is a number. If you format the cell to "date format" it will render the date.
+### Export data to a spreadsheet (.ods format)
+From the display view it is possible to export to a multiple spreadsheet .ods file.
+Each of the sheets in the exported document contains the coverage per day per topic per newspaper.
+The first column of every sheet is a number. If you format the cell to "date format" it will render the date in human readable format. 
+
+### Export thread to an image
+From the display view it is possible to export to a jpg file.
+First you have to select the numbers of pixels you want for the width of your final image. To satart with, 1200px is a good size, so just type "1200" without the ". 
+You have two options:
++ .jpg, downloads an image (it is crashing for big images, so better use the .zip option)
++ .zip, downloads a zip folder with many files: two images per topic (just the areas and the areas an the front pages) + the composite image + just the newspaper images without the highlighted areas.
 
 ### Use keyboard shortcuts to make some actions while coding:
 + ← = previous image
