@@ -27,6 +27,39 @@ You have two options:
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
 
 ## Developer
+### Install
+1. Manage ruby versions via RVM (ruby version manager): https://rvm.io/rvm/install/
+
+2. Use RVM to get ruby 1.9 and make it the default with RVM (https://rvm.io/rubies/installing/):
+
+  `rvm install 1.9.3`
+
+3. Install bundler for good package management (http://gembundler.com):
+
+  `gem install bundler`
+
+4. Grab the PageOneX code from github:
+  https://github.com/numeroteca/PageOneX
+
+  `git clone git@github.com:numeroteca/pageonex.git`
+
+5. Go to the directory you cloned the code into, and install all the gem dependencies listed in the Gemfile:
+
+  `bundle install`
+
+6. Load the media (newspaper data) to the database:
+
+    `rake scraping:update_media`
+
+7. Set up the development sqlite database:
+
+  `rake db:migrate`
+
+8. Run the server:
+
+  `rails server`
+You should be able to hit http://localhost:3000 and see something.
+
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
 
