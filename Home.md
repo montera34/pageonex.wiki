@@ -2,9 +2,9 @@ This is the wiki for PageOneX. We'll use this to document everything related to 
 
 Help us document the project!
 
-We have divided it in 2 sections>
-* [User](#pageonex-for-users)
-* [Developer](#developer)
+We have divided this wiki in two sections:
+* PageOneX for users 
+* PageOneX for developers
 
 ## PageOneX for users
 ### Export data to a spreadsheet (.ods format)
