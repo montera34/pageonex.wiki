@@ -33,7 +33,11 @@ Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.
 
 ## PageOneX for Developers
 ### Installation guide
-How to deploy PageOneX locally or in your own server:
+How to deploy PageOneX locally or in your own server.
+
+Note: You will need to have postgresSQL installed for the development environment, and mySQL for production environment.
+You can avoid production environment by `bundle --without production`
+
 1. Manage ruby versions via RVM (ruby version manager): https://rvm.io/rvm/install/
 
 2. Use RVM to get ruby 1.9 and make it the default with RVM (https://rvm.io/rubies/installing/):
@@ -52,8 +56,9 @@ How to deploy PageOneX locally or in your own server:
 5. Go to the directory you cloned the code into, and install all the gem dependencies listed in the Gemfile:
 
   `bundle install`
+  I had some problems with rmagick gem, try `sudo apt-get install libmagickwand-dev`
 
-6. Load the media (newspaper data) to the database:
+6. Load the media (newspaper data) to the database: 
 
     `rake scraping:update_media`
 
@@ -65,6 +70,8 @@ How to deploy PageOneX locally or in your own server:
 
   `rails server`
 You should be able to hit http://localhost:3000 and see something.
+
+ALternatively you can install
 
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
