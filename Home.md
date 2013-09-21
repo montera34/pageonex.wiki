@@ -30,7 +30,7 @@ You have two options:
 
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
 
-## Developer
+## PageOneX for Developers
 ### Installation guide
 How to deploy PageOneX locally or in your own server:
 1. Manage ruby versions via RVM (ruby version manager): https://rvm.io/rvm/install/
