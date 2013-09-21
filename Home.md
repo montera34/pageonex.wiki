@@ -3,10 +3,10 @@ This is the wiki for PageOneX. We'll use this to document everything related to 
 Help us document the project!
 
 We have divided it in 2 sections>
-* [User](#user)
+* [User](#pageonex-for-users)
 * [Developer](#developer)
 
-## User
+## PageOneX for users
 ### Export data to a spreadsheet (.ods format)
 From the display view it is possible to export to a multiple spreadsheet .ods file.
 Each of the sheets in the exported document contains the coverage per day per topic per newspaper.
