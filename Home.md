@@ -4,7 +4,7 @@ Help us document the project!
 
 We have divided this wiki in two sections:
 * [PageOneX for users ](wiki#pageonex-for-users)
-* PageOneX for developers
+* [PageOneX for developers](wiki#pageonex-for-developers)
 
 ## PageOneX for users
 ### Export data to a spreadsheet (.ods format)
