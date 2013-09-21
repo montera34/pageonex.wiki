@@ -2,6 +2,10 @@ This is the wiki for PageOneX. We'll use this to document everything related to 
 
 Help us document the project!
 
+We have divided it in 2 sections>
+* [User](#user)
+* [Developer](#developer)
+
 ## User
 ### Export data to a spreadsheet (.ods format)
 From the display view it is possible to export to a multiple spreadsheet .ods file.
@@ -10,7 +14,7 @@ The first column of every sheet is a number. If you format the cell to "date for
 
 ### Export thread to an image
 From the display view it is possible to export to a jpg file.
-First you have to select the numbers of pixels you want for the width of your final image. To satart with, 1200px is a good size, so just type "1200" without the ". 
+First you have to select the numbers of pixels you want for the width of your final image. To start with, 1200px is a good size, so just type "1200" without the ". 
 You have two options:
 + .jpg, downloads an image (it is crashing for big images, so better use the .zip option)
 + .zip, downloads a zip folder with many files: two images per topic (just the areas and the areas an the front pages) + the composite image + just the newspaper images without the highlighted areas.
@@ -27,7 +31,8 @@ You have two options:
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
 
 ## Developer
-### Install
+### Installation guide
+How to deploy PageOneX locally or in your own server:
 1. Manage ruby versions via RVM (ruby version manager): https://rvm.io/rvm/install/
 
 2. Use RVM to get ruby 1.9 and make it the default with RVM (https://rvm.io/rubies/installing/):
@@ -63,11 +68,11 @@ You should be able to hit http://localhost:3000 and see something.
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
 
-The pagination is made using`will_paginate gem` and the styling with 'bootstrap-will_paginate'.
+The pagination is made using `will_paginate gem` and the styling with 'bootstrap-will_paginate'.
 
 ### How to update the list of newspapers available from Kiosko.net?
 
-First you need to run the scraperm it will check all the newspapers available in kiosko.net and will write the new found ones in public/kiosko_scraped.csv
+First you need to run the scraper, it will check all the newspapers available in kiosko.net and will write the new found ones in public/kiosko_scraped.csv
 
      rake scraping:update_media['public/kiosko_scraped.csv']
 
