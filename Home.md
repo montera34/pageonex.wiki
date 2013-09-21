@@ -71,8 +71,6 @@ You can avoid production environment by `bundle --without production`
   `rails server`
 You should be able to hit http://localhost:3000 and see something.
 
-ALternatively you can install
-
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
 
