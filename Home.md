@@ -90,6 +90,8 @@ Change value to false at config/initializers/application.rb:
 
 `Pageonex::Application.config.use_local_images = true`
 
+For Heroku: This is useful when the sever where the PageOneX is deployed has not much space. It will embed the images from kiosko.net
+
 ### Granting admin privileges ###
 From the console (replace user@domain.com with the user's email). The console should be run in production mode.
 
