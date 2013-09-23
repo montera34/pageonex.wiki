@@ -56,15 +56,14 @@ You can avoid production environment by `bundle --without production`
 5. Go to the directory you cloned the code into, and install all the gem dependencies listed in the Gemfile:
 
   `bundle install`
-  I had some problems with rmagick gem, try `sudo apt-get install libmagickwand-dev`
 
-6. Load the media (newspaper data) to the database: 
-
-    `rake scraping:update_media`
-
-7. Set up the development sqlite database:
+6. Set up the development sqlite database:
 
   `rake db:migrate`
+
+7. Load the media (newspaper data) to the database: 
+
+    `rake scraping:update_media`
 
 8. Run the server:
 
