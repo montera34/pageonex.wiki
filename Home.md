@@ -70,6 +70,16 @@ You can avoid production environment by `bundle --without production`
   `rails server`
 You should be able to hit http://localhost:3000 and see something.
 
+#### To install make a Heroku install
+You will need to add to these gems to the Gemfile:
+```ruby
+gem 'rails_12factor'	# Heroku logging y servir assets (without this it doesn't serve images, css…)
+gem 'thin'
+gem 'nokogiri' 
+```
+Then you need to ```bundle install``` and push again to Heroku.
+
+
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
 
