@@ -27,7 +27,7 @@ You have two options:
 
 
 ### Tutorial: How to use PageOneX
-![Tutorial PageOnex in Spanish](http://image.slidesharecdn.com/pageonex-130215184518-phpapp02/95/slide-1-638.jpg?1360975658)
+[![Tutorial PageOnex in Spanish](http://image.slidesharecdn.com/pageonex-130215184518-phpapp02/95/slide-1-638.jpg?1360975658)](http://www.slideshare.net/contrapunto/tutorial-pageonex)
 
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
 
