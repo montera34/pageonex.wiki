@@ -53,7 +53,9 @@ You can avoid production environment by `bundle --without production`
 
   `git clone git@github.com:numeroteca/pageonex.git`
 
-5. Go to the directory you cloned the code into, and install all the gem dependencies listed in the Gemfile:
+It will generate a directory called 'pageonex'. 
+
+5. Go to the directory you cloned the code into `cd pageonex`, and install all the gem dependencies listed in the Gemfile:
 
   `bundle install`
 
@@ -79,6 +81,20 @@ gem 'nokogiri'
 ```
 Then you need to ```bundle install``` and push again to Heroku.
 
+#### Install in Debian Squeeze ####
+```bash
+apt-get install ruby
+apt-get install rubygems
+apt-get install rails
+apt-get install imagemagick
+apt get install libmagick-dev
+apt-get install libmagickwand-dev
+apt-get install libxslt-dev libxml2-dev
+apt-get install libpq-de
+mysql2
+curl -L https://get.rvm.io | bash -s stable
+gem install bundler
+```
 
 ### Controlling pagination: number of threads in /threads index:
 Change the value of `self.per_page = 20` in app/models/threadx.rb
