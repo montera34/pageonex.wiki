@@ -103,9 +103,9 @@ The pagination is made using `will_paginate gem` and the styling with 'bootstrap
 
 ### How to update the list of newspapers available from Kiosko.net?
 
-First you need to run the scraper, it will check all the newspapers available in kiosko.net and will write the new found ones in public/kiosko_scraped.csv
+First you need to run the scraper, it will check all the newspapers available in kiosko.net and will write the new found ones in public/kiosko_media_list.csv
 
-     rake scraping:update_media['public/kiosko_scraped.csv']
+     rake scraping:update_media['public/kiosko_media_list.csv']
 
 Then you need to update the list of newspapers into the data base:
 
