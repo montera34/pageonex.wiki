@@ -31,6 +31,10 @@ You have two options:
 
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
 
+[![Video tutorial PageOneX in Spanish](http://img.youtube.com/vi/xSo6pe_IcbQ/0.jpg)](http://www.youtube.com/watch?v=xSo6pe_IcbQ)
+
+Video tutorial: How to use PageOneX in Spanish.
+
 ## PageOneX for Developers
 ### Installation guide
 How to deploy PageOneX locally or in your own server.
