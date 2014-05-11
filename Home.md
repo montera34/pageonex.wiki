@@ -27,13 +27,21 @@ You have two options:
 
 
 ### Tutorial: How to use PageOneX
+
+####Slides
 [![Tutorial PageOnex in Spanish](http://image.slidesharecdn.com/pageonex-130215184518-phpapp02/95/slide-1-638.jpg?1360975658)](http://www.slideshare.net/contrapunto/tutorial-pageonex)
 
 Tutorial in slides in Spanish about [How to use PageOneX](http://www.slideshare.net/contrapunto/tutorial-pageonex) by Anibal Rossi (in Spanish).
 
+#####Videos
+
 [![Video tutorial PageOneX in Spanish](http://img.youtube.com/vi/xSo6pe_IcbQ/0.jpg)](http://www.youtube.com/watch?v=xSo6pe_IcbQ)
 
-Video tutorial: How to use PageOneX in Spanish.
+Video tutorial: [How to use PageOneX (Spanish) | Cómo funciona PageOneX](http://www.youtube.com/watch?v=xSo6pe_IcbQ).
+
+[![Video tutorial PageOneX in Spanish](http://img.youtube.com/vi/pfhKqnA4R1s/0.jpg)](https://www.youtube.com/watch?v=pfhKqnA4R1s)
+
+Video tutorial: [How to crete a thread in PageOneX | Cómo crear un hilo en PageOneX](https://www.youtube.com/watch?v=pfhKqnA4R1s).
 
 ## PageOneX for Developers
 ### Installation guide
@@ -151,6 +159,6 @@ Open rails console:
 
      rails console production
 
-An once inside:
+And once inside:
 
      Threadx.find_by_thread_name([slug]).scrape_all_images true
