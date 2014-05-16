@@ -113,7 +113,7 @@ Change the value of `self.per_page = 20` in app/models/threadx.rb
 
 The pagination is made using `will_paginate gem` and the styling with 'bootstrap-will_paginate'.
 
-The default order of the threads is set at "default_scope order('created_at DESC')" in app/models/threadx.rb
+The default order of the threads is set at `default_scope order('created_at DESC')` in app/models/threadx.rb
 
 ### How to update the list of newspapers available from Kiosko.net?
 
