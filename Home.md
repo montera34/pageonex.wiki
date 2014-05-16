@@ -113,6 +113,8 @@ Change the value of `self.per_page = 20` in app/models/threadx.rb
 
 The pagination is made using `will_paginate gem` and the styling with 'bootstrap-will_paginate'.
 
+The default order of the threads is set at "default_scope order('created_at DESC')" in app/models/threadx.rb
+
 ### How to update the list of newspapers available from Kiosko.net?
 
 First you need to run the scraper, it will check all the newspapers available in kiosko.net and will write the new found ones in public/kiosko_media_list.csv
