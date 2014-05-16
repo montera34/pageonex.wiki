@@ -3,7 +3,7 @@ This is the wiki for PageOneX. We'll use this to document everything related to 
 Help us document the project!
 
 We have divided this wiki in two sections:
-* [PageOneX for users ](wiki#pageonex-for-users)
+* [PageOneX for users ](/numeroteca/pageonex/wiki#pageonex-for-users)
 * [PageOneX for developers](wiki#pageonex-for-developers)
   * [Installation guide](wiki#installation-guide)
 
