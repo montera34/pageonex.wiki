@@ -4,8 +4,8 @@ Help us document the project!
 
 We have divided this wiki in two sections:
 * [PageOneX for users ](/numeroteca/pageonex/wiki#pageonex-for-users)
-* [PageOneX for developers](wiki#pageonex-for-developers)
-  * [Installation guide](wiki#installation-guide)
+* [PageOneX for developers](/numeroteca/pageonex/wiki#pageonex-for-developers)
+  * [Installation guide](/numeroteca/pageonex/wiki#installation-guide)
 
 ## PageOneX for users
 ### Export data to a spreadsheet (.ods format)
