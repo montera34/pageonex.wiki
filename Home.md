@@ -8,6 +8,21 @@ We have divided this wiki in two sections:
   * [Installation guide](/numeroteca/pageonex/wiki#installation-guide)
 
 ## PageOneX for users
+
+### How to use it
+
+To start coding you must:
+
+1. Sign up in [PageOneX.com](http://pageonex.com)
+2. Create a thread
+  + title
+  + description
+  + period: start and end date (we suggest to start short, 1 week, and then edit and make the thread larger)
+  + select newspapers
+  + topics (themes you want to code) and related color and description [you can edit and add more later]
+3. Code, that means drawing areas on top of the front page images.
+4. Display. PageOneX will display the data visualization with all the front pages and drawn areas and the bar chart on top of it.
+
 ### Export data to a spreadsheet (.ods format)
 From the display view it is possible to export to a multiple spreadsheet .ods file.
 Each of the sheets in the exported document contains the coverage per day per topic per newspaper.
