@@ -71,6 +71,11 @@ You can avoid production environment by `bundle --without production`
 
   `rvm install 1.9.3`
 
+Then force to use version 1.9.3:
+
+  `rvm use 1.9.3`
+
+
 3. Install bundler for good package management (http://gembundler.com):
 
   `gem install bundler`
@@ -83,6 +88,12 @@ You can avoid production environment by `bundle --without production`
 It will generate a directory called 'pageonex'. 
 
 5. Go to the directory you cloned the code into `cd pageonex`, and install all the gem dependencies listed in the Gemfile:
+
+Install bundler:
+
+  `gem install bundler`
+
+then
 
   `bundle install`
 
