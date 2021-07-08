@@ -24,6 +24,11 @@ GRANT ALL PRIVILEGES ON pageonex.* TO 'pageonexRA'@'%';
 │       └── threads
 └── tmp
 ```
+
+If you have the images of the newspapers from the previous installation move them to `assets/images/kiosko`.
+
+If you have the images of the composites from the previous installation move them to `assets/images/threads`. What we've learnt while making this process is that if the images are not created they are created when visiting a thread. Big threads will take more time to load (also created are the data for downoloading).
+
 6. Create a `env` file to store all the databaes variables. Content of `env`:
 
 ```
