@@ -89,3 +89,11 @@ docker logs pageonex # see logs of image
 
 docker pull pageonex/pageonex #cuándo hay que correrlo
 ```
+
+If you need to stop the container (because you need to restart the image):
+`docker stop pageonex`
+
+If you need to update the docker container image:
+`docker pull pageonex/pageonex`
+
+A new docker container image can be manually build or every time a version is tagged in this repository. See pageonex docker images at https://hub.docker.com/r/pageonex/pageonex/tags
