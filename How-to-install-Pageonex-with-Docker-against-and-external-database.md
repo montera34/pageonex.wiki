@@ -97,6 +97,7 @@ If you need to update the docker container image:
 `docker pull pageonex/pageonex`
 
 A new docker container image can be manually build or every time a version is tagged in this repository. See pageonex docker images at https://hub.docker.com/r/pageonex/pageonex/tags
+
 /running-pageonex-in-your-environment.md
 ---
 There is extra documentation at [Runining pageonex in your environment](https://github.com/montera34/pageonex/blob/master/doc/docker)
