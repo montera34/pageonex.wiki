@@ -8,12 +8,13 @@ As we need to access from remote, we can not use the typical 'localhost'and we n
 
 ```
 CREATE DATABASE pageonex;
-CREATE USER pageonexRA.*'%' identified... [complete];
+CREATE USER 'pageonexRA'@'%' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON pageonex.* TO 'pageonexRA'@'%';
+
 
 ```
 
-4. Insert existing database in the created database: `mysql -u pageonex -p pageonex < 210707_pageonex-prod-db-0707.dump`
+4. Insert existing database in the created database: `mysql -u pageonexRA -p pageonex < 210707_pageonex-prod-db-0707.dump`
 5. Create directories for existing app directories: tmp, threads and kiosko. Create a local-pageonex directory where to store the files:
 
 ```
@@ -57,9 +58,11 @@ docker run -d --name pageonex \
   -v /home/numeroteca/local-pageonex/assets/images/kiosko:/workspace/app/assets/images/kiosko \
   -v /home/numeroteca/local-pageonex/assets/images/threads:/workspace/app/assets/images/threads \
   pageonex/pageonex:latest
-
 ```
-8. With this (https://stackoverflow.com/questions/44543842/how-to-connect-locally-hosted-mysql-database-with-the-docker-container) we saw how to give access to all the IP. We needed to change: "Also, check that your MySQL is listening to all of its interfaces. In your my.cnf search for `bind-address` that should be `0.0.0.0` (consider security issues if your server has public IP)". We finally changed it at `/etc/mysq/mysql.conf.d/mysqld.cnf`.
+Before doing this, you need to install Docker:
+```apt install docker.io```
+
+8. With this (https://stackoverflow.com/questions/44543842/how-to-connect-locally-hosted-mysql-database-with-the-docker-container) we saw how to give access to all the IP. We needed to change: "Also, check that your MySQL is listening to all of its interfaces. In your my.cnf search for `bind-address` that should be `0.0.0.0` (consider security issues if your server has public IP)". We finally changed it at `/etc/mysql/mysql.conf.d/mysqld.cnf`.
 It should be:
 ```
 # Instead of skip-networking the default is now to listen only on
@@ -72,11 +75,13 @@ mysqlx-bind-address	= 0.0.0.0
 
 9. One last thing regarding the user. It gave an error (something like Authentication plugin 'caching_sha2_password' cannot be loaded: dlopen(/usr/local/mysql/lib/plugin/caching_sha2_password.so, 2): image not found) connecting so we had to use this (https://stackoverflow.com/questions/49194719/authentication-plugin-caching-sha2-password-cannot-be-loaded):
 
-`ALTER USER 'yourusername'@'localhost' IDENTIFIED WITH mysql_native_password BY 'youpassword';`
+`ALTER USER 'pageonexRA'@'%' IDENTIFIED WITH mysql_native_password BY 'youpassword';`
 
 10. Now we are ready to run: `./start-pageonex.sh`. Before we have to give it execute rights with: `chmod +x start-pageonex.sh`
 
-11. Check that docker is running in the browser: http://localhost:3000/ and with `command docker ps` and [complete]
+11. Check that docker is running in the browser: http://localhost:3000/ and with `command docker ps` and [complete].
+
+If you are using another server you might access with that IP adress xxx.xxx.xxx.xxx:3000
 
 
 ## Useful docker commands:
